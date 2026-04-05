@@ -1,0 +1,39 @@
+{
+  "cargos": [
+    {
+      "name": "Мешок картошки",
+      "description": "Мешок качественной белорусской картошки, вкусно пальчики оближешь",
+      "weight": "20",
+      "origin": "Какой-нибудь аэропорт",
+      "destination": "Какой-нибудь аэропорт (другой)",
+      "id": "jR8BjTA",
+      "stat": "Создан"
+    },
+    {
+      "name": "БОЛЬШОЙ МЕШОК КАРТОШКИ",
+      "description": "ПРЯМ ВООБЩЕ БОЛЬШОЙ МЕШОК ЖЕСТЬ",
+      "weight": "200",
+      "origin": "Аэропорт",
+      "destination": "Иной аэропорт",
+      "id": "2AKpzaq5aco"
+    },
+    {
+      "name": "Мешок свеклы",
+      "description": "Что она тут делает?",
+      "weight": "15",
+      "origin": "Дронпорт 1",
+      "destination": "Дронпорт 2",
+      "id": "ZZDn_4CDwZo"
+    },
+    {
+      "name": "Редиска",
+      "description": "Сам ты редиско",
+      "weight": "13",
+      "origin": "Аэропорт Огородово",
+      "destination": " Аэропорт Дедово",
+      "id": "WGA-uloTWBA",
+      "stat": "Создан"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
